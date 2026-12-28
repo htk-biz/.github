@@ -1,7 +1,12 @@
 ![HTK](./htk-mark.svg)
 
-## What we build
+## What we do
 
-We build AI agents and automations for everyday business operations. Our work focuses on the steps between a request and a decision, from gathering context and preparing a response to following up on open tasks.
+HTK Biz builds software, AI agents and automations for everyday business operations. We turn business decisions into working processes, from the code that runs them to the checks that tell us when someone needs to step in.
 
-We set clear limits on what agents can do independently, when they need human approval and how their work is recorded.
+## Who we work with
+
+Among the companies we support are **Køien AS** and **JAWK AS**. We handle all software development, automation and day-to-day operations for both companies.
+
+- **Køien AS** is the holding company for JAWK AS.
+- **JAWK AS** has no employees. It is set up as a product company focused exclusively on selling software licenses.
