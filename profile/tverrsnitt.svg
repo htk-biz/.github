@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260">
+<title>HTK Biz</title>
+<rect width="1200" height="260" rx="14" fill="#0D131A"/>
+<g transform="translate(80 73) scale(3.8)"><g fill="#F9FBFF" fill-rule="evenodd">
+<path d="M0 0H9V11H20V0H29V30H20V18H9V30H0Z M31 0H60V8H50V30H41V8H31Z M62 0H71V12L82 0H93L80 14L94 30H82L71 17V30H62Z"/>
+<path d="M104 0H119C126 0 129 3 129 8Q129 13 125 14.3Q130.5 16 130.5 22C130.5 27 126.5 30 120 30H104Z M111 5.7V12H118.5Q122 12 122 8.7Q122 5.7 118.5 5.7Z M111 17.5V24.3H119Q123.3 24.3 123.3 21Q123.3 17.5 119 17.5Z"/>
+<path d="M133.5 8.5H140V30H133.5Z M143 8.5H162V13.5L151.8 24.6H162.4V30H142.6V25L152.7 13.9H143Z"/>
+</g>
+<path fill="#FF793E" d="M133.5 -0.5H140V6H133.5Z"/></g>
+<defs><clipPath id="crop"><rect width="1200" height="260" rx="14"/></clipPath></defs>
+<g clip-path="url(#crop)">
+<path transform="translate(806 0)" d="M82 -22L0 129L82 284" fill="none" stroke="#38414B" stroke-width="2"/>
+<path transform="translate(832 0)" d="M82 -22L0 129L82 284" fill="none" stroke="#38414B" stroke-width="2"/>
+<path transform="translate(858 0)" d="M82 -22L0 129L82 284" fill="none" stroke="#38414B" stroke-width="2"/>
+<path transform="translate(884 0)" d="M82 -22L0 129L82 284" fill="none" stroke="#38414B" stroke-width="2"/>
+<path transform="translate(910 0)" d="M82 -22L0 129L82 284" fill="none" stroke="#38414B" stroke-width="2"/>
+<path transform="translate(936 0)" d="M82 -22L0 129L82 284" fill="none" stroke="#38414B" stroke-width="2"/>
+<path transform="translate(962 0)" d="M82 -22L0 129L82 284" fill="none" stroke="#FF793E" stroke-width="20"/>
+<path transform="translate(988 0)" d="M82 -22L0 129L82 284" fill="none" stroke="#38414B" stroke-width="2"/>
+<path transform="translate(1014 0)" d="M82 -22L0 129L82 284" fill="none" stroke="#38414B" stroke-width="2"/>
+<path transform="translate(1040 0)" d="M82 -22L0 129L82 284" fill="none" stroke="#38414B" stroke-width="2"/>
+<path transform="translate(1066 0)" d="M82 -22L0 129L82 284" fill="none" stroke="#38414B" stroke-width="2"/>
+<path transform="translate(1092 0)" d="M82 -22L0 129L82 284" fill="none" stroke="#38414B" stroke-width="2"/>
+<path transform="translate(1118 0)" d="M82 -22L0 129L82 284" fill="none" stroke="#38414B" stroke-width="2"/>
+<path transform="translate(1144 0)" d="M82 -22L0 129L82 284" fill="none" stroke="#38414B" stroke-width="2"/>
+<path transform="translate(1170 0)" d="M82 -22L0 129L82 284" fill="none" stroke="#38414B" stroke-width="2"/>
+<path transform="translate(1196 0)" d="M82 -22L0 129L82 284" fill="none" stroke="#38414B" stroke-width="2"/>
+</g>
+</svg>
