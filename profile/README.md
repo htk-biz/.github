@@ -1,9 +1,7 @@
-![HTK OS](./header.svg)
+![HTK Biz](./header.svg)
 
 ## Business OS
 
-Vi utvikler en plattform som gir små virksomheter oversikt over økonomi, administrasjon og IT-drift. Målet er at én morgenrapport skal vise hva som har skjedd, hvilke frister som nærmer seg og hva som krever en beslutning.
+Vi utvikler Business OS for å gjøre det enklere for mennesker og KI-agenter å samarbeide om den daglige driften av en virksomhet.
 
-En kundehenvendelse kan for eksempel bli til et svarutkast, en oppgave med frist og et punkt i morgenrapporten. Den ansvarlige får se grunnlaget før svaret sendes.
-
-Vi bygger løsningen rundt tydelige fullmakter, sporbare beslutninger og adskilte data for hver virksomhet.
+Målet er at du skal kunne overlate en oppgave til en agent, følge med på hva den gjør og selv bestemme når den må be om godkjenning. Når flere jobber sammen, skal alle kunne se hva som er gjort, hvem som har ansvaret og hva som gjenstår.

@@ -1,2 +1,2 @@
 # .github
-Offentlig profil for HTK OS
+Offentlig profil for HTK Biz
