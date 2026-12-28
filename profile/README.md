@@ -1,7 +1,9 @@
 ![HTK Biz](./tverrsnitt.svg)
 
-## Business OS
+## What we build
 
-HTK Biz builds Business OS, a platform where people and AI agents work together to run and grow businesses.
+We build AI agents and automations that help teams turn decisions into action. An agent can gather context, prepare a response and flag decisions that need a person's attention.
 
-You decide what agents can do on their own and when they need your approval. We’re building Business OS so you can see what’s been done, who’s responsible and which decisions need your attention.
+### Business OS
+
+We’re developing Business OS to bring people, agents and workflows together. Teams decide what agents can do independently, when they need approval and how to track the work.
