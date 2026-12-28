@@ -1,4 +1,4 @@
-![HTK Biz](./tverrsnitt.svg)
+![HTK](./htk-mark.svg)
 
 ## What we build
 
